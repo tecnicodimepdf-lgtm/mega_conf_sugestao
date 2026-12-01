@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Loteria_MF_intelligence_ver_multiagente",
+  "description": "Lottery prediction engine using Swarm Intelligence with Statistical, Patterns, and Entropy agents.",
+  "requestFramePermissions": []
+}
